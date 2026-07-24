@@ -12,9 +12,12 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'To-Do List App',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.deepPurple,
+        primarySwatch: Colors.brown,
+        scaffoldBackgroundColor: const Color(0xFFF7F1E7),
         useMaterial3: true,
+        fontFamily: 'Roboto',
       ),
       home: const HomePage(),
     );
